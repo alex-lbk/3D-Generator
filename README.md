@@ -10,7 +10,7 @@ Das Ziel des Projekts ist es, ein möglichst präzises, konfigurierbares und dru
 
 Der Generator ist auf die Erstellung des Einstellrades spezialisiert und stellt kein vollständiges Hop-Up-System dar.<br>
 
-<img width="1856" height="1024" alt="Screenshot 2026-11-10 133823" src="https://github.com/user-attachments/assets/c04be115-c6ba-4bad-ac9b-6c28d38f320f" />
+<img width="1856" height="1024" alt="Screenshot der Seite" src="https://github.com/user-attachments/assets/c04be115-c6ba-4bad-ac9b-6c28d38f320f" />
 
 <h2>Funktionen</h2>
 <ul>
